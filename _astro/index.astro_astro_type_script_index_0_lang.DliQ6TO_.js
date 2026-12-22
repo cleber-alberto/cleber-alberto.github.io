@@ -1,0 +1,1 @@
+var e=[`en`,`fr`,`pt`];function t(t){for(let n of t){let t=n.toLowerCase().split(`-`)[0],r=e.find(e=>e===t);if(r)return r}return`en`}var n=document.querySelector(`a[data-lang="${t(navigator.languages??[navigator.language])}"]`);n&&location.replace(n.href);

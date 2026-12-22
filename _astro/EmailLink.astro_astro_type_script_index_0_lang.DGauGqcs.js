@@ -1,0 +1,1 @@
+function e(e){return[...atob(e)].reverse().join(``)}document.addEventListener(`click`,t=>{let n=t.target?.closest(`a[data-address]`);n?.dataset.address&&(t.preventDefault(),window.location.href=`mailto:${e(n.dataset.address)}`)});

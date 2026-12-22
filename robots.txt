@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cleber-alberto.github.io/sitemap-index.xml

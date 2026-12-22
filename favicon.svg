@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#7c3aed"/></linearGradient></defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <svg x="2" y="4" width="60" height="58" viewBox="44 8 332 300">
+  <style>
+    .ol{stroke:#1e293b;stroke-width:5;vector-effect:non-scaling-stroke;stroke-linecap:round;stroke-linejoin:round}
+    .w{fill:#ffffff}.s{fill:#dbe4f0}.s2{fill:#c3d0e2}
+  </style>
+  <g id="wing-left">
+    <path class="ol w" d="M126 120 Q90 116 64 96 Q46 84 52 72 Q60 66 74 72 Q54 58 60 44 Q70 36 86 48 Q78 28 94 20 Q108 18 112 38 Q122 58 140 84 Z"/>
+    <path class="s" d="M70 92 Q96 108 128 112 L134 100 Q100 100 70 92 Z"/>
+    <path d="M74 74 Q100 88 132 92 M88 50 Q104 66 126 72" stroke="#1e293b" stroke-width="4" fill="none" stroke-linecap="round"/>
+  </g><g id="wing-right">
+    <path class="ol w" d="M 294 120 Q 330 116 356 96 Q 374 84 368 72 Q 360 66 346 72 Q 366 58 360 44 Q 350 36 334 48 Q 342 28 326 20 Q 312 18 308 38 Q 298 58 280 84 Z"/>
+    <path class="s" d="M 350 92 Q 324 108 292 112 L 286 100 Q 320 100 350 92 Z"/>
+    <path d="M 346 74 Q 320 88 288 92 M 332 50 Q 316 66 294 72" stroke="#1e293b" stroke-width="4" fill="none" stroke-linecap="round"/>
+  </g>
+  <g id="head">
+    <path class="ol w" d="M210 34 Q300 34 318 120 Q326 170 330 222 Q338 246 362 262 Q300 288 210 290 Q128 290 58 260 Q100 246 102 214 Q96 150 112 104 Q138 36 210 34 Z"/>
+    <path class="s" d="M300 92 Q316 150 318 222 Q324 250 346 262 Q300 280 230 284 Q290 260 298 200 Q304 140 300 92 Z"/>
+    <path d="M148 70 Q170 50 200 46" stroke="#ffffff" stroke-width="10" stroke-linecap="round" fill="none"/>
+    <path d="M136 92 Q140 84 146 78" stroke="#ffffff" stroke-width="10" stroke-linecap="round" fill="none"/>
+    <path class="ol" d="M98 236 Q210 274 336 236" fill="none" stroke-width="4" opacity=".55"/>
+    <g id="eyes">
+      <ellipse class="ol w" cx="180" cy="186" rx="38" ry="44"/>
+      <ellipse class="ol w" cx="246" cy="186" rx="38" ry="44"/>
+      <g class="pupils">
+        <circle cx="200" cy="198" r="13" fill="#1e293b"/>
+        <circle cx="226" cy="198" r="13" fill="#1e293b"/>
+        <circle cx="200" cy="198" r="6.5" fill="none" stroke="#475569" stroke-width="2"/>
+        <circle cx="226" cy="198" r="6.5" fill="none" stroke="#475569" stroke-width="2"/>
+        <circle cx="205" cy="192" r="4" fill="#fff"/>
+        <circle cx="231" cy="192" r="4" fill="#fff"/>
+      </g>
+    </g>
+    <path d="M150 130 Q168 116 192 124" stroke="#1e293b" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <path d="M238 122 Q256 114 270 126" stroke="#1e293b" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <path id="drop" class="ol" d="M290 132 Q300 150 300 160 Q300 172 290 172 Q280 172 280 160 Q280 150 290 132 Z" fill="#7cc4fa" stroke-width="4"/>
+  </g>
+  </svg>
+</svg>

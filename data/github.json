@@ -1,0 +1,106 @@
+{
+  "fetchedAt": "2026-12-22T14:06:26.268Z",
+  "data": {
+    "user": {
+      "login": "cleber-alberto",
+      "name": "Cleber dos Santos Alberto",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/7926271?v=4",
+      "url": "https://github.com/cleber-alberto",
+      "bio": "",
+      "followers": 0,
+      "publicRepos": 3
+    },
+    "repos": [
+      {
+        "name": "cleber-alberto.github.io",
+        "fullName": "cleber-alberto/cleber-alberto.github.io",
+        "description": "Personal website",
+        "url": "https://github.com/cleber-alberto/cleber-alberto.github.io",
+        "homepage": "",
+        "language": null,
+        "languages": {},
+        "topics": [],
+        "stars": 0,
+        "forks": 0,
+        "createdAt": "2026-12-22T13:02:44Z",
+        "updatedAt": "2026-12-22T13:02:47Z",
+        "pushedAt": "2026-12-22T13:43:31Z"
+      },
+      {
+        "name": "release-notes",
+        "fullName": "cleber-alberto/release-notes",
+        "description": "Application for generating release notes from Azure DevOps",
+        "url": "https://github.com/cleber-alberto/release-notes",
+        "homepage": "",
+        "language": null,
+        "languages": {},
+        "topics": [],
+        "stars": 0,
+        "forks": 0,
+        "createdAt": "2023-10-17T03:45:48Z",
+        "updatedAt": "2023-10-17T03:45:48Z",
+        "pushedAt": "2024-09-22T18:23:16Z"
+      },
+      {
+        "name": "multiplayer-game-sample",
+        "fullName": "cleber-alberto/multiplayer-game-sample",
+        "description": "Example Javascript-Node-SocketIO",
+        "url": "https://github.com/cleber-alberto/multiplayer-game-sample",
+        "homepage": "",
+        "language": "HTML",
+        "languages": {
+          "HTML": 30055,
+          "JavaScript": 11991
+        },
+        "topics": [],
+        "stars": 0,
+        "forks": 0,
+        "createdAt": "2021-12-27T18:01:38Z",
+        "updatedAt": "2021-12-27T18:47:48Z",
+        "pushedAt": "2021-12-27T18:47:46Z"
+      }
+    ],
+    "languages": [
+      {
+        "name": "HTML",
+        "bytes": 30055
+      },
+      {
+        "name": "JavaScript",
+        "bytes": 11991
+      }
+    ],
+    "reposPerYear": [
+      {
+        "year": 2021,
+        "count": 1
+      },
+      {
+        "year": 2022,
+        "count": 0
+      },
+      {
+        "year": 2023,
+        "count": 1
+      },
+      {
+        "year": 2024,
+        "count": 0
+      },
+      {
+        "year": 2025,
+        "count": 0
+      },
+      {
+        "year": 2026,
+        "count": 1
+      }
+    ],
+    "totals": {
+      "repos": 3,
+      "stars": 0,
+      "forks": 0,
+      "languages": 2
+    }
+  }
+}
