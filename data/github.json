@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T14:06:26.268Z",
+  "fetchedAt": "2026-12-22T20:07:50.386Z",
   "data": {
     "user": {
       "login": "cleber-alberto",
@@ -11,21 +11,6 @@
       "publicRepos": 3
     },
     "repos": [
-      {
-        "name": "cleber-alberto.github.io",
-        "fullName": "cleber-alberto/cleber-alberto.github.io",
-        "description": "Personal website",
-        "url": "https://github.com/cleber-alberto/cleber-alberto.github.io",
-        "homepage": "",
-        "language": null,
-        "languages": {},
-        "topics": [],
-        "stars": 0,
-        "forks": 0,
-        "createdAt": "2026-12-22T13:02:44Z",
-        "updatedAt": "2026-12-22T13:02:47Z",
-        "pushedAt": "2026-12-22T13:43:31Z"
-      },
       {
         "name": "release-notes",
         "fullName": "cleber-alberto/release-notes",
@@ -62,12 +47,40 @@
     ],
     "languages": [
       {
+        "name": "TypeScript",
+        "bytes": 1670805
+      },
+      {
+        "name": "C#",
+        "bytes": 1459923
+      },
+      {
+        "name": "Shell",
+        "bytes": 77973
+      },
+      {
+        "name": "Astro",
+        "bytes": 62646
+      },
+      {
         "name": "HTML",
         "bytes": 30055
       },
       {
         "name": "JavaScript",
-        "bytes": 11991
+        "bytes": 23459
+      },
+      {
+        "name": "CSS",
+        "bytes": 14307
+      },
+      {
+        "name": "Python",
+        "bytes": 2671
+      },
+      {
+        "name": "Dockerfile",
+        "bytes": 1891
       }
     ],
     "reposPerYear": [
@@ -82,25 +95,13 @@
       {
         "year": 2023,
         "count": 1
-      },
-      {
-        "year": 2024,
-        "count": 0
-      },
-      {
-        "year": 2025,
-        "count": 0
-      },
-      {
-        "year": 2026,
-        "count": 1
       }
     ],
     "totals": {
-      "repos": 3,
+      "repos": 2,
       "stars": 0,
       "forks": 0,
-      "languages": 2
+      "languages": 9
     }
   }
 }
